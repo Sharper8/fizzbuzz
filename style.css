@@ -240,9 +240,9 @@ body {
         max-width: 300px;
     }
     
-    .circle {
-        width: 150px !important;
-        height: 150px !important;
+    .background-animation .circle {
+        width: 150px;
+        height: 150px;
     }
 }
 
